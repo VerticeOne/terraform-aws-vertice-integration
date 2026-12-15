@@ -2,7 +2,7 @@ data "aws_caller_identity" "current" {}
 
 module "vertice_cur_bucket" {
   source  = "terraform-aws-modules/s3-bucket/aws"
-  version = "3.15.1"
+  version = "3.15.2"
 
   bucket        = var.cur_bucket_name
   force_destroy = var.cur_bucket_force_destroy
